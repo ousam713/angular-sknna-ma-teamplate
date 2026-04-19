@@ -2,9 +2,6 @@
   <h2>Available Properties</h2>
 
   <div class="grid">
-    <app-property-card
-      *ngFor="let property of properties"
-      [property]="property">
-    </app-property-card>
+    <app-property-card-component *ngFor="let property of properties" [property]="property"></app-property-card-component>
   </div>
 </div>

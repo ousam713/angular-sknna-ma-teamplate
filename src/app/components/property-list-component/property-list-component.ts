@@ -7,7 +7,7 @@ import { Property } from '../../models/property.ts/property.ts-module';
 @Component({
   selector: 'app-property-list-component',
   standalone:true,
-  imports: [],
+  imports: [CommonModule, PropertyCardComponent],
   templateUrl: './property-list-component.html',
   styleUrl: './property-list-component.css',
 })
