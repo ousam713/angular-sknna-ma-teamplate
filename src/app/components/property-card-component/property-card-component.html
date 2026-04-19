@@ -1,0 +1,14 @@
+<div class="card">
+  <img [src]="property.image" alt="property image" />
+
+  <div class="card-body">
+    <h3>{{ property.title }}</h3>
+    <p class="city">{{ property.city }}</p>
+
+    <p class="price">{{ property.price }} MAD / month</p>
+
+    <div class="tags">
+      <span *ngFor="let tag of property.tags">{{ tag }}</span>
+    </div>
+  </div>
+</div>
